@@ -92,7 +92,7 @@ Key takeaway:
 
 ## 📊 Dataset
 
-For demonstration, the project uses the **Iris dataset** (multi-class classification).
+For demonstration, the project uses the **Titanic dataset**.
 👉 In practice, you can substitute with any Kaggle dataset of choice (e.g., customer churn, fraud detection, etc.).
 
 ---
