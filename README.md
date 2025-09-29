@@ -106,7 +106,3 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 ## 📜 License
 
 This project is licensed under the Apache License.
-
----
-
-Would you like me to also include a **sample Kaggle dataset recommendation** (like the Customer Churn dataset) in the README’s dataset section, so others can immediately try a real-world use case?
